@@ -1,4 +1,5 @@
 # Firedesk Intern Test - anhphan-magnitudeminds
+This repository serves as the central data repository for the operational pipeline under namespace `firedesk-intern-test-anhphan-magnitudeminds-20260608`.
 
 This disposable repository contains mock customer feedback, pipeline data, release notes, and open questions for a local Firedesk connector validation run.
 
