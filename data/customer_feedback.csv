@@ -1,0 +1,16 @@
+date,account,segment,severity,theme,feedback,source
+2026-06-01,Acme Corp,Enterprise,critical,Reliability,"Nightly billing export still fails for Vietnam timezone customers after the v2.8 rollout.",support_ticket
+2026-06-01,Summit Finance,Enterprise,high,Billing,"Invoice totals in the dashboard do not match the CSV export for May renewals.",support_ticket
+2026-06-02,Nova Retail,Mid-Market,medium,SSO,"SSO setup still requires manual metadata edits even though the admin guide says it is automated.",customer_call
+2026-06-02,Pioneer Health,Enterprise,high,Compliance,"Legal is waiting for HIPAA BAA confirmation before expanding the rollout.",account_note
+2026-06-03,Meridian Systems,Enterprise,critical,Security,"Customer reported suspicious API access from an unknown integration token.",support_ticket
+2026-06-03,BluePeak Logistics,Mid-Market,medium,Data Quality,"Pipeline owner field changed twice during sync and confused the renewal forecast.",customer_call
+2026-06-04,Evergreen Foods,SMB,low,Usability,"Users like the new dashboard but want clearer filter labels for saved views.",survey
+2026-06-04,Orion Manufacturing,Mid-Market,high,Performance,"Large account exports time out after 90 seconds when more than 20k rows are selected.",support_ticket
+2026-06-05,Harbor Insurance,Enterprise,medium,Permissions,"Read-only managers can still see the edit button, although saving is blocked.",support_ticket
+2026-06-05,Atlas Robotics,Mid-Market,high,Integration,"GitHub issue sync missed three priority labels during the last import.",customer_call
+2026-06-06,Northstar Labs,SMB,medium,Onboarding,"Sandbox setup took four days because webhook secret instructions were unclear.",account_note
+2026-06-06,Keystone Media,Mid-Market,low,Reporting,"Weekly summary emails are useful but do not include source links.",survey
+2026-06-07,Redwood Bank,Enterprise,critical,Data Loss,"Two uploaded PDFs disappeared from the review folder after connector refresh.",support_ticket
+2026-06-07,Cascade Energy,Enterprise,high,Governance,"Audit log export is missing who approved connector scope changes.",security_review
+2026-06-08,Lumen Education,SMB,medium,Localization,"CSV imports with accented customer names sometimes show mojibake in preview.",support_ticket

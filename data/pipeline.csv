@@ -1,0 +1,16 @@
+account,stage,arr_usd,owner,next_step,risk
+Acme Corp,Renewal Risk,420000,Mai Tran,"Schedule executive review on timezone billing failure.",critical
+Summit Finance,Negotiation,360000,Quang Le,"Reconcile May invoice totals before procurement call.",high
+Nova Retail,Pilot,95000,An Phan,"Confirm SSO metadata automation with IT admin.",medium
+Pioneer Health,Legal Review,510000,Linh Nguyen,"Send HIPAA BAA status and compliance owner update.",high
+Meridian Systems,Expansion,610000,Minh Ho,"Open security incident review for suspicious API access.",critical
+BluePeak Logistics,Renewal,180000,Hoa Pham,"Lock pipeline owner and verify sync audit trail.",medium
+Evergreen Foods,Onboarding,48000,Tuan Do,"Collect saved-view filter feedback from pilot users.",low
+Orion Manufacturing,Technical Validation,220000,Trang Bui,"Run export load test with 20k-row dataset.",high
+Harbor Insurance,Procurement,275000,Khanh Vo,"Clarify read-only role UX before legal review.",medium
+Atlas Robotics,Implementation,140000,Minh Ho,"Backfill missing GitHub labels and rerun sync.",high
+Northstar Labs,Onboarding,62000,An Phan,"Improve webhook secret setup checklist.",medium
+Keystone Media,Adoption,88000,Hoa Pham,"Add source-link request to reporting backlog.",low
+Redwood Bank,Escalation,730000,Linh Nguyen,"Investigate missing PDFs and connector refresh behavior.",critical
+Cascade Energy,Security Review,390000,Quang Le,"Confirm audit log fields for connector approval.",high
+Lumen Education,Trial,52000,Tuan Do,"Test UTF-8 import preview with accented account names.",medium
